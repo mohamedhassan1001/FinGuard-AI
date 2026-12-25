@@ -82,7 +82,5 @@ This project is an educational prototype trained on historical simulated data. P
 ## Authors
 
 - Mohamed Abdullahi Hassan
-- Mohamud Ahmed Mohamed
-- Mohamed Aboubakar Hassan
 
 Developed as part of an Artificial Intelligence course project.
